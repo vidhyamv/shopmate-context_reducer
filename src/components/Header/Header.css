@@ -1,0 +1,41 @@
+header .navigation {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  align-items: center;
+}
+.header-img {
+  width: 45px;
+}
+.header-title {
+  color: #213547;
+}
+header .header-left a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.header-title {
+  font-size: 24px;
+}
+.header-right ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  font-size: 20px;
+  margin: 0;
+}
+.header-right a {
+  color: #213547;
+}
+.header-right a:hover,
+.header-right a.active {
+  color: #646cff;
+}
+.header-right a.active {
+  cursor: default;
+}
+.header-cart-no {
+  font-weight: 600;
+  font-size: 20px;
+}

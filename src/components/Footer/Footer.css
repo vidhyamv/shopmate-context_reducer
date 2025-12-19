@@ -1,0 +1,19 @@
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+.social-apps {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+}
+footer a {
+  color: #213547;
+}
+footer a:hover {
+  color: #646cff;
+  text-decoration: underline;
+}

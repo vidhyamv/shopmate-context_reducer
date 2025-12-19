@@ -1,0 +1,12 @@
+[
+  {"id":1, "name": "Portronics Beem 470 Smart LED Projector", "price": 8000, "image": "/products/product1.jpg" },
+  {"id":2, "name": "Noise Twist Go Smartwatch", "price": 600, "image": "/products/product2.jpg" },
+  {"id":3, "name": "boAt Airdopes 181 Pro TWS Earbuds", "price": 2000, "image": "/products/product3.webp" },
+  {"id":4, "name": "Echo Dot 5th Gen Smart Speaker", "price": 6000, "image": "/products/product4.jpg" },
+  {"id":5, "name": "Apple iPhone 15", "price": 59999, "image": "/products/product5.jpg" },
+  {"id":6, "name": "Projector with Android 13", "price": 6999, "image": "/products/product6.jpg" },
+  {"id":7, "name": "Kuber Industries Lightweight Reversible Double Bed", "price": 999, "image": "/products/product7.jpg" },
+  {"id":8, "name": "Kitchen Portable Hand Forged Circular Handle Chef's Knife", "price": 499, "image": "/products/product8.jpg" },
+  {"id":9, "name": "PeniLo Super New flip Flop", "price": 399, "image": "/products/product9.jpg" },
+  {"id":10, "name": "DULI Dream catcher Wall Hanging for Bedrooms", "price": 209, "image": "/products/product10.jpg" }
+]
