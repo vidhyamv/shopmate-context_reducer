@@ -1,7 +1,7 @@
 import { NavLink, Link } from 'react-router-dom';
 import Logo from './../../assets/logo.png';
 import './Header.css'
-import { useCart } from '../../context/cartContext';
+import { useCart } from '../../context/CartContext';
 
 function Header() {
 
